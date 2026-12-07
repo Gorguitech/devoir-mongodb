@@ -1,0 +1,4 @@
+pymongo==4.19.0
+python-dotenv==1.2.4
+ipykernel==7.4.0
+jupyterlab==4.6.6
