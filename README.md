@@ -10,7 +10,6 @@ Le devoir est réalisé avec MongoDB 8.0 dans un conteneur Docker, sans authenti
 - `docker-compose.yml` : lancement du serveur MongoDB 8.0 accessible uniquement sur `127.0.0.1:27017`.
 - `scripts/01_import.sh` : import reproductible des neuf CSV dans `olist_db`.
 - `requirements.txt` : dépendances Python du notebook.
-- `Devoir_maison_MongoDB.pdf` : sujet du devoir.
 - `rapport_devoir_mongodb.pdf` : rapport final des résultats.
 - `.env.example` : modèle du fichier `.env` (variables de connexion).
 - `data/` : dossier où placer les CSV (non remis, voir l'étape 2).
